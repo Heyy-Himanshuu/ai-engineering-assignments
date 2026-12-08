@@ -1,4 +1,4 @@
-# AI Engineering Assignments
+# GenAI
 
 Assignments for the AI Engineering course (L&D Programme), organised week by week.
 
